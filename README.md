@@ -48,6 +48,9 @@ docker build . -t ig-builder
 
 This creates a Docker image named `ig-builder` with all the required dependencies. `make builder` does the same.
 
+The image contains the IG Publisher version that was the latest when the image was built. Add `--no-cache` to the
+command to update it.
+
 #### Run the Build
 
 To build the Implementation Guide, run the following command from the project root:
@@ -73,7 +76,8 @@ This command:
 
 After the build completes:
 - The generated IG will be in the `output/` directory
-- Open `output/index.html` in a web browser to view the IG
+- Open `output/index.html` in a web browser to view the IG. The template puts the pages in `output/en/`; the workflow
+  that publishes the IG moves them back to the root
 - Check `output/qa.html` for validation results and quality checks
 - The build log is printed to the console while the container runs
 

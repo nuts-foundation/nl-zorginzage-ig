@@ -7,6 +7,14 @@ fsh-generated
 input-cache
 build-cache
 
+# HL7 IG Publisher scripts #
+############################
+# The auto-builder refuses an IG that has these in its repository
+/_build.*
+/_genonce.*
+/_gencontinuous.*
+/_updatePublisher.*
+
 # Windows generated files #
 ###########################
 Thumbs.db

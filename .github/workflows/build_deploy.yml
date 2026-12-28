@@ -105,6 +105,18 @@ jobs:
             -v ${{ github.workspace }}/ig.ini:/app/ig.ini \
             -v ${{ github.workspace }}/sushi-config.yaml:/app/sushi-config.yaml \
             localhost:5000/nuts-foundation/publisher:latest
+      - name: Move pages out of the language folder
+        # The template puts all pages in /en/, with redirects at the original URLs. The guide has one edition, partly
+        # in Dutch and partly in English, so publish the pages at the original URLs instead.
+        run: |
+          pages="$RUNNER_TEMP/pages"
+          rsync -a --exclude '/en/' output/ "$pages/"
+          rsync -a --ignore-times output/en/ "$pages/"
+          perl -pi -e 's#(href|src)="\.\./#$1="#g; s#(href|src)="en/#$1="#g' "$pages"/*.html
+          if grep -l 'lang-redirects.js' "$pages"/*.html; then
+            echo "::error::These pages still redirect to a language folder"
+            exit 1
+          fi
       - name: Update published versions
         env:
           PATHS: ${{ steps.paths.outputs.paths }}
@@ -112,10 +124,10 @@ jobs:
           for path in $PATHS; do
             if [ "$path" = "." ]; then
               # Replace the root, but keep the version directories next to it
-              rsync -a --checksum --delete --exclude '/.git' --exclude '/current/' --exclude '/[0-9]*/' output/ site/
+              rsync -a --checksum --delete --exclude '/.git' --exclude '/current/' --exclude '/[0-9]*/' "$RUNNER_TEMP/pages/" site/
             else
               mkdir -p "site/$path"
-              rsync -a --checksum --delete output/ "site/$path/"
+              rsync -a --checksum --delete "$RUNNER_TEMP/pages/" "site/$path/"
             fi
           done
           cd site
