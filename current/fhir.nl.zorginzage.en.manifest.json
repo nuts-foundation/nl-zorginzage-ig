@@ -1,7 +1,7 @@
 {
-  "version" : "1.0.2",
+  "version" : "1.0.3-draft",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261228134842",
+  "date" : "20261228141322",
   "name" : "fhir.nl.zorginzage",
   "jurisdiction" : "urn:iso:std:iso:3166#NL"
 }

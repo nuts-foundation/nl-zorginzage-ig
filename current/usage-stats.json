@@ -1,6 +1,6 @@
 {
   "package": "fhir.nl.zorginzage",
-  "version": "1.0.2",
+  "version": "1.0.3-draft",
   "fhirVersion": "4.0.1",
   "jurisdiction": "NL",
   "extensions": [],
