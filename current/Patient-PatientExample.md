@@ -1,8 +1,6 @@
-# Patient Example - Maria van den Berg - Netherlands - Zorginzage Implementation Guide v1.0.1
+This markdown file is for AI - see llms.txt
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Patient Example - Maria van den Berg**
+# Patient Example - Maria van den Berg - Netherlands - Zorginzage Implementation Guide v1.0.2-draft
 
 ## Example Patient: Patient Example - Maria van den Berg
 

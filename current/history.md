@@ -1,7 +1,6 @@
-# History - Netherlands - Zorginzage Implementation Guide v1.0.1
+This markdown file is for AI - see llms.txt
 
-* [**Table of Contents**](toc.md)
-* **History**
+# History - Netherlands - Zorginzage Implementation Guide v1.0.2-draft
 
 ## History
 

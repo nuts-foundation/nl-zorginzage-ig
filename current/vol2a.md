@@ -1,7 +1,6 @@
-# Volume 2a - Netherlands - Zorginzage Implementation Guide v1.0.1
+This markdown file is for AI - see llms.txt
 
-* [**Table of Contents**](toc.md)
-* **Volume 2a**
+# Volume 2a - Netherlands - Zorginzage Implementation Guide v1.0.2-draft
 
 ## Volume 2a
 
