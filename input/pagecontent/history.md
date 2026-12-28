@@ -4,6 +4,17 @@
 - [Current development version (main)](https://nuts-foundation.github.io/nl-zorginzage-ig/current/)
 - [Source code](https://github.com/nuts-foundation/nl-zorginzage-ig)
 
+### Version: 1.0.2
+- [Implementation Guide](https://nuts-foundation.github.io/nl-zorginzage-ig/1.0.2/)
+- [Source code](https://github.com/nuts-foundation/nl-zorginzage-ig/tree/v1.0.2)
+
+Dit is de najaarsrelease van 2026.
+
+Wijzigingen:
+- Volume 1: de roadmap is bijgewerkt. De generieke functies die voor het najaar van 2026 waren gepland, zijn
+  doorgeschoven naar 2027.
+- De IG gebruikt een nieuwe template (`fhir2.base.template`). De URL's van de pagina's blijven gelijk.
+
 ### Version: 1.0.1
 - [Implementation Guide](https://nuts-foundation.github.io/nl-zorginzage-ig/1.0.1/)
 - [Source code](https://github.com/nuts-foundation/nl-zorginzage-ig/tree/v1.0.1)
