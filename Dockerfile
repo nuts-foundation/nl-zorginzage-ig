@@ -24,12 +24,10 @@ WORKDIR /app
 # Install the FHIR Shorthand transfiler:
 RUN npm i -g fsh-sushi
 
-# Download the IG publisher.
-COPY ./_updatePublisher.sh .
-RUN bash ./_updatePublisher.sh -y
-RUN chmod +x *.sh *.bat
+# Download the latest IG publisher.
+RUN curl -fsSL https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar -o /usr/local/publisher.jar
 
 # Note: ig.ini and sushi-config.yaml should be mounted as volumes when running the container
 # This allows for configuration changes without rebuilding the image
 
-CMD ["bash", "_genonce.sh"]
+CMD ["java", "-Dfile.encoding=UTF-8", "-jar", "/usr/local/publisher.jar", "-ig", "."]
