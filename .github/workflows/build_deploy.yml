@@ -94,6 +94,7 @@ jobs:
           fi
           echo "Publishing version $version to: $paths"
           echo "paths=$paths" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build
@@ -115,6 +116,24 @@ jobs:
           perl -pi -e 's#(href|src)="\.\./#$1="#g; s#(href|src)="en/#$1="#g' "$pages"/*.html
           if grep -l 'lang-redirects.js' "$pages"/*.html; then
             echo "::error::These pages still redirect to a language folder"
+            exit 1
+          fi
+      - name: Show publication status
+        # The IG Publisher labels everything outside HL7's own publication process as a local development build
+        env:
+          VERSION: ${{ steps.paths.outputs.version }}
+        run: |
+          pages="$RUNNER_TEMP/pages"
+          if [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            status="Dit is een gepubliceerde release."
+          else
+            status="Deze versie is in ontwikkeling en is geen release."
+          fi
+          url="https://nuts-foundation.github.io/nl-zorginzage-ig/history.html"
+          export BOX="Zorginzage Implementation Guide $VERSION. $status Zie <a href=\"$url\">alle gepubliceerde versies</a>."
+          perl -0pi -e 's#(<p id="publish-box">).*?(</p>)#$1$ENV{BOX}$2#gs' "$pages"/*.html
+          if ! grep -qF "$BOX" "$pages/index.html" || grep -lE 'id="publish-box">.*Local Development build' "$pages"/*.html; then
+            echo "::error::The publication status could not be set on all pages"
             exit 1
           fi
       - name: Update published versions
