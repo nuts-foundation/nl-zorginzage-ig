@@ -2,6 +2,6 @@
   "id" : "fhir.nl.zorginzage",
   "type" : "ImplementationGuide",
   "url" : "http://nuts-foundation.github.io/nl-zorginzage-ig/ImplementationGuide/fhir.nl.zorginzage",
-  "version" : "1.0.2-draft",
+  "version" : "1.0.2",
   "name" : "NlZorginzageIG"
 }]

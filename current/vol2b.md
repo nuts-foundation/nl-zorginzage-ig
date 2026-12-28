@@ -1,6 +1,6 @@
 This markdown file is for AI - see llms.txt
 
-# Volume 2b - Netherlands - Zorginzage Implementation Guide v1.0.2-draft
+# Volume 2b - Netherlands - Zorginzage Implementation Guide v1.0.2
 
 ## Volume 2b
 

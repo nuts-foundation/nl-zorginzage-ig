@@ -12,11 +12,11 @@ This markdown file is for AI - see llms.txt
   "id" : "fhir.nl.zorginzage",
   "language" : "en",
   "url" : "http://nuts-foundation.github.io/nl-zorginzage-ig/ImplementationGuide/fhir.nl.zorginzage",
-  "version" : "1.0.2-draft",
+  "version" : "1.0.2",
   "name" : "NlZorginzageIG",
   "title" : "Netherlands - Zorginzage Implementation Guide",
   "status" : "active",
-  "date" : "2026-12-28T13:27:02+00:00",
+  "date" : "2026-12-28T13:48:42+00:00",
   "publisher" : "Stichting ActiZ",
   "contact" : [{
     "name" : "Stichting ActiZ",

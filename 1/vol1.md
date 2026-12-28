@@ -1,7 +1,6 @@
-# Volume 1 - Netherlands - Zorginzage Implementation Guide v1.0.1
+This markdown file is for AI - see llms.txt
 
-* [**Table of Contents**](toc.md)
-* **Volume 1**
+# Volume 1 - Netherlands - Zorginzage Implementation Guide v1.0.2
 
 ## Volume 1
 
@@ -81,13 +80,17 @@ Voor de doorontwikkeling van deze Zorginzage-specificatie wordt de volgende road
 
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
-| adressering | Zorginzage-specifiek | generieke functie adressering (trial-use) | generieke functie adressering | generieke functie adressering |
-| lokalisatie | geen onderdeel van Zorginzage-specificatie | generieke functie lokalisatie (trial-use) | generieke functie lokalisatie | generieke functie lokalisatie |
+| adressering | Zorginzage-specifiek | Zorginzage-specifiek | generieke functie adressering (trial-use) | generieke functie adressering |
+| lokalisatie | geen onderdeel van Zorginzage-specificatie | geen onderdeel van Zorginzage-specificatie | geen onderdeel van Zorginzage-specificatie | generieke functie lokalisatie (trial-use) |
 | authenticatie van organisaties | Zorginzage-specifiek | Zorginzage-specifiek | generieke functie authenticatie (trial-use) | generieke functie authenticatie |
-| toestemming | Zorginzage-specifiek | Zorginzage-specifiek | generieke functie toestemming (trial-use) | generieke functie toestemming |
-| authenticatie van personen | Zorginzage-specifiek | Zorginzage-specifiek | dezi | dezi |
-| autorisatie | Zorginzage-specifiek | Zorginzage-specifiek | generieke functie autorisatie (trial-use) | generieke functie autorisatie |
-| netwerkbeveiliging | Zorginzage-specifiek | landelijke specificaties Veilig Netwerk (trial-use) | landelijke specificaties Veilig Netwerk | landelijke specificaties Veilig Netwerk |
+| toestemming | Zorginzage-specifiek | Zorginzage-specifiek | LDN:LSPxNuts-bouwblok | nog te bepalen |
+| authenticatie van personen | Zorginzage-specifiek | Zorginzage-specifiek | LDN:LSPxNuts-bouwblok | nog te bepalen |
+| autorisatie | Zorginzage-specifiek | Zorginzage-specifiek | LDN:LSPxNuts-bouwblok | nog te bepalen |
+| netwerkbeveiliging | Zorginzage-specifiek | Zorginzage-specifiek | bouwblok uit het Landelijk Afsprakenstelsel (LAS), indien beschikbaar | nog te bepalen |
+
+De najaarsrelease van 2026 bevat alleen patches. De generieke functies die voor deze release waren gepland, zijn doorgeschoven. De inhoud van de releases in 2027 is een verwachting en staat nog niet vast.
+
+In het kader van het landelijk dekkend netwerk (LDN) worden afspraken geformaliseerd tussen het Landelijk Schakelpunt (LSP) en Nuts. We zijn voornemens deze afspraken te verwerken in de Zorginzage-specificatie. In de roadmap zijn ze aangeduid als LDN:LSPxNuts-bouwblok.
 
 De roadmap wordt bepaald op basis van input van de eigenaar en de deelnemers van de Zorginzage-specificatie. De roadmap is afhankelijk van externe factoren waarop de eigenaar en de deelnemers van de Zorginzage-specificatie slechts in beperkte mate invloed hebben. De roadmap kan per release van de Zorginzage-specificatie worden aangepast.
 

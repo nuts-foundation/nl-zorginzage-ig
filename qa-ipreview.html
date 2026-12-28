@@ -3,6 +3,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
     <title>IP Review</title>
     <link rel="stylesheet" href="fhir.css"/>
+    <script src="fhir-publisher-scripts.js" type="text/javascript"></script>
   </head>
   <body>
     <h1>IP Review</h1>
@@ -25,7 +26,7 @@
         <li>
 This material derives from the HL7 Terminology (THO). THO is copyright &copy;1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see:           <a href="https://terminology.hl7.org/license.html">https://terminology.hl7.org/license.html</a>
           <div id="ipp_1" data-fhir="generated">
-             <button onClick="var t = document.getElementById('ipp_1'); var s = document.getElementById('ipp2_1'); if (s.innerHTML != '') { t.innerHTML = s.innerHTML; s.innerHTML = ''; var a = t.querySelector('a, button'); if (a) a.focus(); }" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
+             <button data-fhir-target="ipp_1" data-fhir-action="show-usage" data-fhir-source="ipp2_1" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show Usage</button>
           </div>
           <div style="display: none" id="ipp2_1">
 
@@ -52,7 +53,16 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
     <ul>
       <li>
 
-          IG &copy; 2026+ Stichting ActiZ.  Package fhir.nl.zorginzage#1.0.1 based on FHIR 4.0.1. Generated 2026-11-15
+
+
+
+          IG &copy; 2026+ Stichting ActiZ.  
+          Package fhir.nl.zorginzage#1.0.2 based on FHIR 4.0.1.
+          Generated 
+  
+    2026-12-28
+  
+
           
           
                       Links: Table of Contents |
@@ -65,14 +75,22 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
       </li>
       <li>
 
-          hl7.fhir.us.hai: Healthcare Associated Infection Implementation Guide  &reg;&copy; HL7 |
+            &reg;&copy; HL7 |
              
-                CC0
+                Creative Commons 0
          (        <a href="searchform.html">src</a>
 )
       </li>
       <li>
-Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.1) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="vol3.html">src</a>
+
+          Netherlands - Zorginzage Implementation Guide  &reg;&copy; HL7 |
+             
+                Creative Commons 0
+         (        <a href="searchform.html">src</a>
+)
+      </li>
+      <li>
+Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.2) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="vol3.html">src</a>
 )
       </li>
     </ul>
@@ -109,9 +127,18 @@ Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.1)
         </td>
         <td>
 
+
+
+
           IG &copy; 2026+           <a style="color:var(--footer-hyperlink-text-color)" href="https://www.actiz.nl">Stichting ActiZ</a>
-.  Package fhir.nl.zorginzage#1.0.1 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
-. Generated           <span title="Sun, Nov 15, 2026 12:32+0000">2026-11-15</span>
+.  
+          Package fhir.nl.zorginzage#1.0.2 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+.
+          Generated 
+            <span title="2026-12-28 13:48:00 +0000">
+    2026-12-28
+  </span>
+
 
                     <br/>
 
@@ -169,6 +196,28 @@ Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.1)
         </td>
         <td>
           <a href="https://github.com/nuts-foundation/nl-zorginzage-ig">Source code</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="history.html">web</a>
+        </td>
+        <td>
+          <a href="https://nuts-foundation.github.io/nl-zorginzage-ig/1.0.2/">nuts-foundation.github.io</a>
+        </td>
+        <td>
+          <a href="https://nuts-foundation.github.io/nl-zorginzage-ig/1.0.2/">Implementation Guide</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="history.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/nuts-foundation/nl-zorginzage-ig/tree/v1.0.2">github.com</a>
+        </td>
+        <td>
+          <a href="https://github.com/nuts-foundation/nl-zorginzage-ig/tree/v1.0.2">Source code</a>
         </td>
       </tr>
       <tr>
@@ -674,6 +723,13 @@ Search must be performed on bsn (              <code class="language-plaintext h
       </tr>
     </table>
     <h2>Internal Images</h2>
-    <table class="grid"></table>
+    <table class="grid">
+      <tr>
+        <td>
+../assets/images/nld.svg          <br/>
+          <img src="assets/images/nld.svg" alt="../assets/images/nld.svg" width="600px" height="auto"/>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>

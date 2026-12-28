@@ -1,43 +1,43 @@
 {
-  "date" : "Mon, 28 Dec, 2026 13:27:02 +0000",
+  "date" : "Mon, 28 Dec, 2026 13:48:42 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-fhir.nl.zorginzage.json",
-    "size" : 2637,
+    "size" : 2631,
     "processes" : [{
       "activity" : "load",
-      "start" : 22,
-      "length" : 8
+      "start" : 26,
+      "length" : 18
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 22,
-      "length" : 10
+      "start" : 26,
+      "length" : 9
     },
     {
       "activity" : "generateNarratives",
-      "start" : 22,
-      "length" : 65
+      "start" : 26,
+      "length" : 86
     },
     {
       "activity" : "validate",
-      "start" : 23,
-      "length" : 2898
+      "start" : 27,
+      "length" : 3095
     },
     {
       "activity" : "generate1",
-      "start" : 26,
-      "length" : 42
+      "start" : 30,
+      "length" : 52
     },
     {
       "activity" : "generate2",
-      "start" : 28,
-      "length" : 47
+      "start" : 32,
+      "length" : 62
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 32,
-      "length" : 1
+      "start" : 36,
+      "length" : 2
     }]
   },
   {
@@ -45,87 +45,87 @@
     "size" : 1852,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 22,
-      "length" : 4
+      "start" : 26,
+      "length" : 5
     },
     {
       "activity" : "load-configure",
-      "start" : 22,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 22,
-      "length" : 1
+      "start" : 26,
+      "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 22,
-      "length" : 224
+      "start" : 26,
+      "length" : 405
     },
     {
       "activity" : "validate",
-      "start" : 26,
-      "length" : 109
+      "start" : 30,
+      "length" : 119
     },
     {
       "activity" : "generate1",
-      "start" : 26,
-      "length" : 10
+      "start" : 30,
+      "length" : 11
     },
     {
       "activity" : "generate2",
-      "start" : 28,
+      "start" : 32,
       "length" : 23
     },
     {
       "activity" : "generateExampleZip",
+      "start" : 36,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 45,
+    "processes" : [{
+      "activity" : "generate2",
       "start" : 32,
       "length" : 1
     }]
   },
   {
     "name" : "/fsh-generated/includes/menu.xml",
-    "size" : 3818,
+    "size" : 3818
+  },
+  {
+    "name" : "/input/pagecontent/vol3.md",
+    "size" : 2365,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 28,
-      "length" : 1
+      "start" : 32,
+      "length" : 2
     }]
   },
   {
-    "name" : "/fsh-generated/includes/fsh-link-references.md",
-    "size" : 45
+    "name" : "/input/pagecontent/vol1.md",
+    "size" : 15042,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/history.md",
+    "size" : 2104,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/vol2a.md",
     "size" : 25674,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 28,
-      "length" : 7
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/vol3.md",
-    "size" : 2365
-  },
-  {
-    "name" : "/input/pagecontent/vol2b.md",
-    "size" : 4081,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 28,
-      "length" : 1
-    }]
-  },
-  {
-    "name" : "/input/pagecontent/vol1.md",
-    "size" : 14721,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 28,
-      "length" : 3
+      "start" : 32,
+      "length" : 5
     }]
   },
   {
@@ -133,11 +133,11 @@
     "size" : 943
   },
   {
-    "name" : "/input/pagecontent/history.md",
-    "size" : 1630,
+    "name" : "/input/pagecontent/vol2b.md",
+    "size" : 4081,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 28,
+      "start" : 32,
       "length" : 1
     }]
   },
@@ -147,6 +147,11 @@
   },
   {
     "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
-    "size" : 4240
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
   }]
 }

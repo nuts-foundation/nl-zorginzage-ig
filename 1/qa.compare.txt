@@ -1,24 +1,17 @@
 NlZorginzageIG : Validation Results
 =========================================
 
-err = 0, warn = 13, info = 1, broken links = 0
+err = 0, warn = 9, info = 1, broken links = 0
 $--
 Generated $--. FHIR version $-- for fhir.nl.zorginzage#$-- (canonical = http://nuts-foundation.github.io/nl-zorginzage-ig)
- Build Errors : 0 / 13 / 0
+ Build Errors : 0 / 6 / 0
  /app/fsh-generated/resources/ImplementationGuide-fhir.nl.zorginzage : 0 / 2 / 2
  /app/fsh-generated/resources/Patient-PatientExample : 0 / 1 / 1
 </table>
 
 == n/a ==
+WARNING: /app/output/en/vol2b.html: The html source has duplicate element ids: msg1,msg2,msg3,part1-head,part1-lifeline,part2-head,part2-lifeline,part3-head,part3-lifeline. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
 WARNING: /app/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
-WARNING: /app/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
@@ -26,9 +19,12 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 
 
 == fsh-generated/resources/ImplementationGuide-fhir.nl.zorginzage.json ==
+WARNING: ImplementationGuide/fhir.nl.zorginzage: ImplementationGuide.dependsOn[2].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/nictiz.fhir.nl.r4.nl-core/ImplementationGuide/nictiz.fhir.nl.r4.nl-core'
+WARNING: ImplementationGuide/fhir.nl.zorginzage: ImplementationGuide.dependsOn[2]: The canonical URL http://fhir.org/packages/nictiz.fhir.nl.r4.nl-core/ImplementationGuide/nictiz.fhir.nl.r4.nl-core doesn't point to an actual ImplementationGuide resource
 INFORMATION: Resource: The resource ImplementationGuide/fhir.nl.zorginzage could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/Patient-PatientExample.json ==
+WARNING: Patient/PatientExample: Patient.identifier[0].system: No definition could be found for URL value 'http://fhir.nl/fhir/NamingSystem/bsn'
 
 

@@ -1,0 +1,157 @@
+{
+  "date" : "Mon, 28 Dec, 2026 13:48:42 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-fhir.nl.zorginzage.json",
+    "size" : 2631,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 26,
+      "length" : 18
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 26,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 86
+    },
+    {
+      "activity" : "validate",
+      "start" : 27,
+      "length" : 3095
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 52
+    },
+    {
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 62
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 36,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-PatientExample.json",
+    "size" : 1852,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 26,
+      "length" : 5
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 26,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 405
+    },
+    {
+      "activity" : "validate",
+      "start" : 30,
+      "length" : 119
+    },
+    {
+      "activity" : "generate1",
+      "start" : 30,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 23
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 36,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 45,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 3818
+  },
+  {
+    "name" : "/input/pagecontent/vol3.md",
+    "size" : 2365,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/vol1.md",
+    "size" : 15042,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/history.md",
+    "size" : 2104,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/vol2a.md",
+    "size" : 25674,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 943
+  },
+  {
+    "name" : "/input/pagecontent/vol2b.md",
+    "size" : 4081,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 32,
+      "length" : 1
+    }]
+  }]
+}

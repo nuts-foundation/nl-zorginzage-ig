@@ -6,7 +6,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Volume 1 - Netherlands - Zorginzage Implementation Guide v1.0.2-draft</title>
+    <title>Volume 1 - Netherlands - Zorginzage Implementation Guide v1.0.2</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -58,7 +58,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">Netherlands - Zorginzage Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">1.0.2-draft - release
+            <span style="display:inline-block;">1.0.2 - release
 
 
 
@@ -228,7 +228,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.2-draft) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://nuts-foundation.github.io/nl-zorginzage-ig/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Netherlands - Zorginzage Implementation Guide - Local Development build (v1.0.2) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://nuts-foundation.github.io/nl-zorginzage-ig/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Volume 1</h2>
   
 
@@ -388,26 +388,26 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <thead>
     <tr>
       <th>Release Zorginzage-specificatie</th>
-      <th>juni 2026 (versie 1.x)</th>
-      <th>najaar 2026</th>
-      <th>voorjaar 2027</th>
-      <th>najaar 2027</th>
+      <th>juni 2026 (versie 1.0.0)</th>
+      <th>najaar 2026 (versie 1.0.2)</th>
+      <th>voorjaar 2027 (verwacht)</th>
+      <th>najaar 2027 (verwacht)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>adressering</td>
       <td>Zorginzage-specifiek</td>
+      <td>Zorginzage-specifiek</td>
       <td>generieke functie adressering (trial-use)</td>
-      <td>generieke functie adressering</td>
       <td>generieke functie adressering</td>
     </tr>
     <tr>
       <td>lokalisatie</td>
       <td>geen onderdeel van Zorginzage-specificatie</td>
+      <td>geen onderdeel van Zorginzage-specificatie</td>
+      <td>geen onderdeel van Zorginzage-specificatie</td>
       <td>generieke functie lokalisatie (trial-use)</td>
-      <td>generieke functie lokalisatie</td>
-      <td>generieke functie lokalisatie</td>
     </tr>
     <tr>
       <td>authenticatie van organisaties</td>
@@ -420,32 +420,36 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>toestemming</td>
       <td>Zorginzage-specifiek</td>
       <td>Zorginzage-specifiek</td>
-      <td>generieke functie toestemming (trial-use)</td>
-      <td>generieke functie toestemming</td>
+      <td>LDN:LSPxNuts-bouwblok</td>
+      <td>nog te bepalen</td>
     </tr>
     <tr>
       <td>authenticatie van personen</td>
       <td>Zorginzage-specifiek</td>
       <td>Zorginzage-specifiek</td>
-      <td>dezi</td>
-      <td>dezi</td>
+      <td>LDN:LSPxNuts-bouwblok</td>
+      <td>nog te bepalen</td>
     </tr>
     <tr>
       <td>autorisatie</td>
       <td>Zorginzage-specifiek</td>
       <td>Zorginzage-specifiek</td>
-      <td>generieke functie autorisatie (trial-use)</td>
-      <td>generieke functie autorisatie</td>
+      <td>LDN:LSPxNuts-bouwblok</td>
+      <td>nog te bepalen</td>
     </tr>
     <tr>
       <td>netwerkbeveiliging</td>
       <td>Zorginzage-specifiek</td>
-      <td>landelijke specificaties Veilig Netwerk (trial-use)</td>
-      <td>landelijke specificaties Veilig Netwerk</td>
-      <td>landelijke specificaties Veilig Netwerk</td>
+      <td>Zorginzage-specifiek</td>
+      <td>bouwblok uit het Landelijk Afsprakenstelsel (LAS), indien beschikbaar</td>
+      <td>nog te bepalen</td>
     </tr>
   </tbody>
 </table>
+
+<p>De najaarsrelease van 2026 bevat alleen patches. De generieke functies die voor deze release waren gepland, zijn doorgeschoven. De inhoud van de releases in 2027 is een verwachting en staat nog niet vast.</p>
+
+<p>In het kader van het landelijk dekkend netwerk (LDN) worden afspraken geformaliseerd tussen het Landelijk Schakelpunt (LSP) en Nuts. We zijn voornemens deze afspraken te verwerken in de Zorginzage-specificatie. In de roadmap zijn ze aangeduid als LDN:LSPxNuts-bouwblok.</p>
 
 <p>De roadmap wordt bepaald op basis van input van de eigenaar en de deelnemers van de Zorginzage-specificatie. De roadmap is afhankelijk van externe factoren waarop de eigenaar en de deelnemers van de Zorginzage-specificatie slechts in beperkte mate invloed hebben. De roadmap kan per release van de Zorginzage-specificatie worden aangepast.</p>
 
@@ -617,9 +621,9 @@ verwijst.</li>
 
 
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.actiz.nl">Stichting ActiZ</a>.  
-          Package fhir.nl.zorginzage#1.0.2-draft based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package fhir.nl.zorginzage#1.0.2 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-28 13:27:00 +0000">
+  <span title="2026-12-28 13:48:00 +0000">
     2026-12-28
   </span>
 
